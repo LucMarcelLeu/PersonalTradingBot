@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-PersonalTradingBot.Worker-fb2fb5e8-e22d-4bbc-abf4-c3004d42d5c8</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.9" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.15" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PersonalTradingBot.Application\PersonalTradingBot.Application.csproj" />
+    <ProjectReference Include="..\PersonalTradingBot.Infrastructure\PersonalTradingBot.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="PersonalTradingBot.Api/PersonalTradingBot.Api.csproj" />
+  <Project Path="PersonalTradingBot.Application/PersonalTradingBot.Application.csproj" />
+  <Project Path="PersonalTradingBot.Domain/PersonalTradingBot.Domain.csproj" />
+  <Project Path="PersonalTradingBot.Infrastructure/PersonalTradingBot.Infrastructure.csproj" />
+  <Project Path="PersonalTradingBot.Tests/PersonalTradingBot.Tests.csproj" />
+  <Project Path="PersonalTradingBot.Worker/PersonalTradingBot.Worker.csproj" />
+</Solution>
